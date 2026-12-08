@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MaintiDoc SAN</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body>
+  <header class="bar">
+    <div class="frame brand">
+      <span class="mark" aria-hidden="true">M</span>
+      <span><strong>MaintiDoc</strong><small>SAN-LAB 2000</small></span>
+      <button id="logout" class="ghost end" type="button" hidden>Se déconnecter</button>
+    </div>
+  </header>
+  <main class="frame">
+    <div id="login-view" class="login-grid">
+      <section class="intro">
+        <h1>Assistant documentaire<br>de maintenance SAN</h1>
+        <p>Interrogez le manuel, ouvrez les sources et consultez les interventions de votre équipe.</p>
+        <dl>
+          <div><dt>Sources consultables</dt><dd>Pages, tableaux et schémas du manuel pédagogique.</dd></div>
+          <div><dt>Interventions fictives</dt><dd>Historique et tickets reliés au matériel de votre équipe.</dd></div>
+          <div><dt>Validation humaine</dt><dd>Relisez chaque brouillon avant sa création.</dd></div>
+        </dl>
+      </section>
+      <section class="panel sign-in">
+        <h2>Ouvrir une session</h2>
+        <form id="login-form">
+          <label>Identifiant<input name="username" autocomplete="username" required maxlength="32"></label>
+          <label>Mot de passe<input name="password" type="password" autocomplete="current-password" required maxlength="128"></label>
+          <div class="row">
+            <label>Modèle<select name="provider"><option value="ollama">Ollama local</option><option value="groq">Groq API</option></select></label>
+            <label>Recherche<select name="mode" id="mode"><option value="replay">Exemples enregistrés</option><option value="live">Recherche en direct</option></select></label>
+          </div>
+          <p id="login-hint" class="muted">Choisissez les exemples enregistrés pour démarrer rapidement.</p>
+          <button class="primary" type="submit">Se connecter</button>
+          <p id="login-error" role="alert" class="error" hidden></p>
+        </form>
+      </section>
+    </div>
+
+    <div id="workspace" hidden>
+      <section class="workspace-head">
+        <div><h1>Espace de maintenance</h1><p id="account" class="muted"></p></div>
+        <p id="connection" class="connection"></p>
+      </section>
+      <div class="workspace-grid">
+        <div>
+          <section class="panel application">
+            <nav class="tabs" aria-label="Outils">
+              <button type="button" data-tab="manual" aria-pressed="true">Documentation</button>
+              <button type="button" data-tab="maintenance" aria-pressed="false">Maintenance</button>
+            </nav>
+            <form id="ask-form" class="tab-content">
+              <label>Question sur le manuel<textarea name="question" required maxlength="2000" rows="3" placeholder="Ex. Que signifie un voyant orange ?"></textarea></label>
+              <div id="examples" class="examples" aria-label="Questions de démonstration"></div>
+              <div id="visual-inputs" hidden>
+                <label>Description visuelle (facultatif)<input name="visual_hint" maxlength="400" placeholder="Ex. schéma des deux chemins Fibre Channel"></label>
+                <label>Photo du panneau (facultatif)<input name="photo" type="file" accept="image/jpeg,image/png,image/webp"></label>
+                <p class="muted">JPEG, PNG ou WebP, 2 Mio maximum. En mode Groq, la photo redimensionnée est transmise au modèle.</p>
+              </div>
+              <button type="submit" class="primary">Interroger le manuel</button>
+            </form>
+            <div id="maintenance-tab" class="tab-content" hidden>
+              <label>Équipement<input id="equipment" maxlength="32"></label>
+              <button type="button" id="read-records" class="secondary">Consulter l’historique et les tickets</button>
+              <form id="ticket-form">
+                <label>Titre du brouillon<input name="title" maxlength="120" required></label>
+                <label>Description<textarea name="description" maxlength="2000" required rows="3"></textarea></label>
+                <button type="submit" class="primary">Préparer un brouillon</button>
+              </form>
+              <p id="read-only" class="muted" hidden>Cette session donne accès à la consultation.</p>
+            </div>
+          </section>
+          <p id="status-text" role="status" class="status" hidden></p>
+          <section id="result" class="panel result" aria-live="polite" hidden></section>
+          <section id="source" class="panel result" hidden></section>
+        </div>
+        <aside class="panel details">
+          <h2>Activité locale</h2>
+          <dl id="metrics" class="metrics"></dl>
+          <button type="button" id="refresh-metrics" class="secondary">Actualiser l’activité</button>
+          <p class="muted">Latence p95 sur les dernières requêtes API. Les journaux conservent des métadonnées techniques.</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

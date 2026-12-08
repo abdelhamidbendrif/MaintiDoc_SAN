@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+/reference/
+/*.zip
+/work/data/maintidoc_san_extraction/maintenance/
+/work/data/maintidoc_san_extraction/indices/qdrant/.lock

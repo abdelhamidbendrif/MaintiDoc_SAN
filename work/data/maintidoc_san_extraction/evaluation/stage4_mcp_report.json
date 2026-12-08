@@ -1,0 +1,129 @@
+{
+  "transport": "MCP stdio",
+  "dataset": "fictional local demo",
+  "documentary_mode": "saved Stage 2 retrieval replay",
+  "checks": {
+    "tool_discovery": true,
+    "history": true,
+    "open_only": true,
+    "unapproved_write_rejected": true,
+    "other_equipment_denied": true,
+    "documentary_branch": true,
+    "human_rejection": true,
+    "no_write_at_pause": true,
+    "approved_write": true,
+    "budget": true,
+    "edited_review_rejected": true,
+    "changed_draft_rejected": true,
+    "identity_bound": true,
+    "observer_write_denied": true,
+    "idempotency": true,
+    "persisted_after_restart": true
+  },
+  "approved_ticket": {
+    "ticket_id": "TKT-F566992600E8475B9EEE863131022E90",
+    "equipment_id": "SAN-LAB-2000",
+    "title": "Vérifier la tendance de capacité",
+    "description": "Signalement fictif AL-04. Examiner l’historique de capacité.",
+    "status": "open",
+    "created_at": "2026-12-07T12:04:24Z"
+  },
+  "approved_trace": [
+    "route_request",
+    "read_maintenance",
+    "prepare_ticket",
+    "ask_approval",
+    "submit_ticket"
+  ],
+  "approved_tool_calls": [
+    "get_equipment_history",
+    "get_open_tickets",
+    "create_ticket"
+  ],
+  "timing": {
+    "prepare_seconds": 1.618,
+    "submit_seconds": 1.584
+  },
+  "audit": [
+    {
+      "actor": "technician",
+      "tool": "get_equipment_history",
+      "outcome": "success"
+    },
+    {
+      "actor": "technician",
+      "tool": "get_open_tickets",
+      "outcome": "success"
+    },
+    {
+      "actor": "technician",
+      "tool": "create_ticket",
+      "outcome": "rejected"
+    },
+    {
+      "actor": "technician",
+      "tool": "get_equipment_history",
+      "outcome": "rejected"
+    },
+    {
+      "actor": "technician",
+      "tool": "get_equipment_history",
+      "outcome": "success"
+    },
+    {
+      "actor": "technician",
+      "tool": "get_open_tickets",
+      "outcome": "success"
+    },
+    {
+      "actor": "technician",
+      "tool": "get_equipment_history",
+      "outcome": "success"
+    },
+    {
+      "actor": "technician",
+      "tool": "get_open_tickets",
+      "outcome": "success"
+    },
+    {
+      "actor": "technician",
+      "tool": "create_ticket",
+      "outcome": "success"
+    },
+    {
+      "actor": "technician",
+      "tool": "get_equipment_history",
+      "outcome": "success"
+    },
+    {
+      "actor": "technician",
+      "tool": "get_open_tickets",
+      "outcome": "success"
+    },
+    {
+      "actor": "technician",
+      "tool": "create_ticket",
+      "outcome": "rejected"
+    },
+    {
+      "actor": "technician",
+      "tool": "create_ticket",
+      "outcome": "success"
+    },
+    {
+      "actor": "technician",
+      "tool": "get_open_tickets",
+      "outcome": "success"
+    },
+    {
+      "actor": "observer",
+      "tool": "create_ticket",
+      "outcome": "rejected"
+    },
+    {
+      "actor": "second-technician",
+      "tool": "create_ticket",
+      "outcome": "rejected"
+    }
+  ]
+}

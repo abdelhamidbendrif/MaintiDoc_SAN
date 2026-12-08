@@ -1,0 +1,254 @@
+{
+  "mode": "replay",
+  "results": {
+    "Q3": {
+      "question": "Which figure shows the two independent Fibre Channel paths?",
+      "route": "multimodal",
+      "trace": [
+        "classify",
+        "retrieve_text",
+        "retrieve_images",
+        "assemble_evidence",
+        "draft_answer",
+        "validate_answer",
+        "finish"
+      ],
+      "selected_pages": [
+        3,
+        2,
+        6,
+        9
+      ],
+      "selected_figure": "FIG-02",
+      "method": "retrieved document evidence",
+      "answer": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "FIG-02 (page 3)",
+            "source_id": "SAN-MAN-001:p3:page_03_text",
+            "quote": "FIG-02 : deux chemins independants entre les HBA des hotes, les fabrics et les ports de controleur."
+          }
+        ],
+        "clarification_question": null
+      },
+      "citation_issues": [],
+      "awaiting_user": false,
+      "error": null
+    },
+    "Q4": {
+      "question": "Que signifie un voyant orange sur le SAN-LAB 2000 ?",
+      "route": "text",
+      "trace": [
+        "classify",
+        "retrieve_text",
+        "assemble_evidence",
+        "draft_answer",
+        "validate_answer"
+      ],
+      "selected_pages": [
+        5,
+        2,
+        4,
+        7
+      ],
+      "selected_figure": null,
+      "method": "structured alarm rows",
+      "answer": {
+        "status": "needs_clarification",
+        "claims": [
+          {
+            "text": "AL-01 — Chemin FC degrade",
+            "source_id": "SAN-MAN-001:p5:page_05_text",
+            "quote": "Chemin FC degrade"
+          },
+          {
+            "text": "AL-02 — Disque en pre-alerte",
+            "source_id": "SAN-MAN-001:p5:page_05_text",
+            "quote": "Disque en pre-alerte"
+          },
+          {
+            "text": "AL-04 — Capacite libre faible",
+            "source_id": "SAN-MAN-001:p5:page_05_text",
+            "quote": "Capacite libre faible"
+          }
+        ],
+        "clarification_question": "Quel code d’alarme est affiché ?"
+      },
+      "citation_issues": [],
+      "awaiting_user": true,
+      "error": null
+    },
+    "Q4_follow_up": {
+      "question": "Que signifie le code d’alarme AL-04 sur le SAN-LAB 2000 ?",
+      "route": "text",
+      "trace": [
+        "classify",
+        "retrieve_text",
+        "assemble_evidence",
+        "draft_answer",
+        "validate_answer",
+        "wait_for_code",
+        "retrieve_text",
+        "assemble_evidence",
+        "draft_answer",
+        "validate_answer",
+        "finish"
+      ],
+      "selected_pages": [
+        5,
+        7,
+        2,
+        4
+      ],
+      "selected_figure": null,
+      "method": "structured alarm rows",
+      "answer": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "AL-04 — Capacite libre faible",
+            "source_id": "SAN-MAN-001:p5:page_05_text",
+            "quote": "Capacite libre faible"
+          }
+        ],
+        "clarification_question": null
+      },
+      "citation_issues": [],
+      "awaiting_user": false,
+      "error": null
+    },
+    "Q5": {
+      "question": "Which exact RAID level does the SAN-LAB 2000 use?",
+      "route": "text",
+      "trace": [
+        "classify",
+        "retrieve_text",
+        "assemble_evidence",
+        "draft_answer",
+        "validate_answer",
+        "finish"
+      ],
+      "selected_pages": [
+        2,
+        4,
+        7,
+        1
+      ],
+      "selected_figure": null,
+      "method": "retrieved document evidence",
+      "answer": {
+        "status": "insufficient_evidence",
+        "claims": [
+          {
+            "text": "The manual does not specify an exact RAID level.",
+            "source_id": "SAN-MAN-001:p2:page_02_text",
+            "quote": "Protection donnees             Groupe de disques protege ; details RAID non specifies"
+          }
+        ],
+        "clarification_question": null
+      },
+      "citation_issues": [],
+      "awaiting_user": false,
+      "error": null
+    },
+    "citation_rejection": {
+      "question": "Quels contrôleurs possède le SAN-LAB 2000 ?",
+      "route": "text",
+      "trace": [
+        "classify",
+        "retrieve_text",
+        "assemble_evidence",
+        "draft_answer",
+        "validate_answer",
+        "finish"
+      ],
+      "selected_pages": [
+        2,
+        4,
+        1,
+        7
+      ],
+      "selected_figure": null,
+      "method": "groq",
+      "answer": {
+        "status": "citation_rejected",
+        "claims": [],
+        "clarification_question": null
+      },
+      "citation_issues": [
+        "Evidence quote could not be verified: invented:id"
+      ],
+      "awaiting_user": false,
+      "error": null
+    },
+    "empty_input": {
+      "question": " ",
+      "route": "empty",
+      "trace": [
+        "classify",
+        "finish"
+      ],
+      "selected_pages": [],
+      "selected_figure": null,
+      "method": "input check",
+      "answer": {
+        "status": "invalid_input",
+        "claims": [],
+        "clarification_question": "Enter a question about the manual."
+      },
+      "citation_issues": [],
+      "awaiting_user": false,
+      "error": null
+    },
+    "invalid_follow_up": {
+      "question": "Que signifie un voyant orange sur le SAN-LAB 2000 ?",
+      "route": "empty",
+      "trace": [
+        "classify",
+        "retrieve_text",
+        "assemble_evidence",
+        "draft_answer",
+        "validate_answer",
+        "wait_for_code",
+        "finish"
+      ],
+      "selected_pages": [
+        5,
+        2,
+        4,
+        7
+      ],
+      "selected_figure": null,
+      "method": "input check",
+      "answer": {
+        "status": "invalid_input",
+        "claims": [],
+        "clarification_question": "Enter one displayed alarm code, for example AL-04."
+      },
+      "citation_issues": [],
+      "awaiting_user": false,
+      "error": null
+    },
+    "retrieval_error": {
+      "question": "A question absent from the replay",
+      "route": "text",
+      "trace": [
+        "classify",
+        "retrieve_text",
+        "finish"
+      ],
+      "selected_pages": [],
+      "selected_figure": null,
+      "method": "runtime error",
+      "answer": {
+        "status": "runtime_error",
+        "claims": [],
+        "clarification_question": null
+      },
+      "citation_issues": [],
+      "awaiting_user": false,
+      "error": "This question has no saved retrieval run. Use the live workflow."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+*
+!pyproject.toml
+!uv.lock
+!steps/
+!steps/**
+!web/
+!web/**
+**/__pycache__/

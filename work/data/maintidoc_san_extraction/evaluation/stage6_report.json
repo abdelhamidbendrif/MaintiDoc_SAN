@@ -1,0 +1,1466 @@
+{
+  "document_sha256": "caec09fa5cadf68924ac1c75194498aaa9329d8c5e5cf1071939b3b50002b3f9",
+  "judgments_sha256": "070aeac38a3a3e5af8a9d22c0bde03e14a458df5cc9fb24bb2a3febc514db9dd",
+  "text_model": "BAAI/bge-m3",
+  "scope": "Pilot on one fictional manual. Partitions use disjoint labeled pages.",
+  "partitions": {
+    "train": {
+      "pages": [
+        2,
+        3,
+        5
+      ],
+      "cases": 18,
+      "languages": {
+        "fr": 6,
+        "en": 6,
+        "ar": 6
+      }
+    },
+    "validation": {
+      "pages": [
+        4
+      ],
+      "cases": 5,
+      "languages": {
+        "fr": 2,
+        "en": 2,
+        "ar": 1
+      }
+    },
+    "test": {
+      "pages": [
+        6,
+        7,
+        9
+      ],
+      "cases": 15,
+      "languages": {
+        "fr": 6,
+        "en": 6,
+        "ar": 3
+      }
+    }
+  },
+  "reranker": {
+    "training_pairs": 69,
+    "regularization": 1.0,
+    "candidates": [
+      {
+        "regularization": 1.0,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9483111075100186,
+        "mrr_at_10": 1.0
+      },
+      {
+        "regularization": 0.3,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9483111075100186,
+        "mrr_at_10": 1.0
+      },
+      {
+        "regularization": 0.1,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9483111075100186,
+        "mrr_at_10": 1.0
+      }
+    ],
+    "original_weights": {
+      "dense_similarity": 0.0,
+      "inverse_rank": 1.0,
+      "concept_overlap": 1.0,
+      "word_overlap": 1.0
+    },
+    "adapted_weights": {
+      "dense_similarity": 0.023269792157441918,
+      "inverse_rank": 1.096151801431422,
+      "concept_overlap": 1.0171717162227778,
+      "word_overlap": 1.0118880814656817
+    }
+  },
+  "validation": {
+    "metrics": {
+      "dense_only": {
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9458971940601235,
+        "mrr_at_10": 1.0
+      },
+      "original": {
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9483111075100186,
+        "mrr_at_10": 1.0
+      },
+      "adapted": {
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9483111075100186,
+        "mrr_at_10": 1.0
+      }
+    },
+    "cases": [
+      {
+        "id": "V01",
+        "question": "Quels indicateurs le tableau associe-t-il à un volume LUN saturé ou lent ?",
+        "language": "fr",
+        "relevance": {
+          "p04_table_01": 2,
+          "page_04_text": 1
+        },
+        "rankings": {
+          "dense_only": [
+            "p04_table_01",
+            "page_02_text",
+            "p02_table_01",
+            "p05_table_01",
+            "page_04_text",
+            "page_05_text",
+            "p03_table_01",
+            "page_03_text"
+          ],
+          "original": [
+            "p04_table_01",
+            "page_02_text",
+            "p02_table_01",
+            "page_04_text",
+            "p05_table_01",
+            "page_05_text",
+            "page_03_text",
+            "p03_table_01"
+          ],
+          "adapted": [
+            "p04_table_01",
+            "page_02_text",
+            "p02_table_01",
+            "page_04_text",
+            "p05_table_01",
+            "page_05_text",
+            "page_03_text",
+            "p03_table_01"
+          ]
+        },
+        "metrics": {
+          "dense_only": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.9327783893101107,
+            "mrr_at_10": 1.0
+          },
+          "original": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.944847956559586,
+            "mrr_at_10": 1.0
+          },
+          "adapted": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.944847956559586,
+            "mrr_at_10": 1.0
+          }
+        },
+        "ndcg_change": 0.0
+      },
+      {
+        "id": "V02",
+        "question": "In DISC-02, which records should be consulted when a disk enters pre-alert?",
+        "language": "en",
+        "relevance": {
+          "page_04_text": 2
+        },
+        "rankings": {
+          "dense_only": [
+            "page_04_text",
+            "p05_table_01",
+            "p04_table_01",
+            "p02_table_01",
+            "page_05_text",
+            "p03_table_01",
+            "page_03_text",
+            "page_02_text"
+          ],
+          "original": [
+            "page_04_text",
+            "p05_table_01",
+            "p04_table_01",
+            "page_05_text",
+            "p02_table_01",
+            "page_03_text",
+            "p03_table_01",
+            "page_02_text"
+          ],
+          "adapted": [
+            "page_04_text",
+            "p05_table_01",
+            "p04_table_01",
+            "page_05_text",
+            "p02_table_01",
+            "page_03_text",
+            "p03_table_01",
+            "page_02_text"
+          ]
+        },
+        "metrics": {
+          "dense_only": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "original": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "adapted": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          }
+        },
+        "ndcg_change": 0.0
+      },
+      {
+        "id": "V03",
+        "question": "لماذا لا يكفي ضوء القرص لتحديد مستوى الخطر في قسم الأقراص؟",
+        "language": "ar",
+        "relevance": {
+          "page_04_text": 2
+        },
+        "rankings": {
+          "dense_only": [
+            "page_04_text",
+            "p02_table_01",
+            "p05_table_01",
+            "page_05_text",
+            "p04_table_01",
+            "page_02_text",
+            "page_03_text",
+            "p03_table_01"
+          ],
+          "original": [
+            "page_04_text",
+            "p02_table_01",
+            "page_05_text",
+            "p05_table_01",
+            "p04_table_01",
+            "page_02_text",
+            "page_03_text",
+            "p03_table_01"
+          ],
+          "adapted": [
+            "page_04_text",
+            "p02_table_01",
+            "page_05_text",
+            "p05_table_01",
+            "p04_table_01",
+            "page_02_text",
+            "page_03_text",
+            "p03_table_01"
+          ]
+        },
+        "metrics": {
+          "dense_only": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "original": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "adapted": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          }
+        },
+        "ndcg_change": 0.0
+      },
+      {
+        "id": "V04",
+        "question": "Quels éléments documentaires faut-il vérifier après une perte de liaison de l'enceinte ?",
+        "language": "fr",
+        "relevance": {
+          "p04_table_01": 2,
+          "page_04_text": 1
+        },
+        "rankings": {
+          "dense_only": [
+            "page_04_text",
+            "p04_table_01",
+            "page_03_text",
+            "page_05_text",
+            "p03_table_01",
+            "p05_table_01",
+            "p02_table_01",
+            "page_02_text"
+          ],
+          "original": [
+            "page_04_text",
+            "p04_table_01",
+            "page_03_text",
+            "page_05_text",
+            "p05_table_01",
+            "page_02_text",
+            "p03_table_01",
+            "p02_table_01"
+          ],
+          "adapted": [
+            "page_04_text",
+            "p04_table_01",
+            "page_03_text",
+            "page_05_text",
+            "p05_table_01",
+            "p03_table_01",
+            "page_02_text",
+            "p02_table_01"
+          ]
+        },
+        "metrics": {
+          "dense_only": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.7967075809905066,
+            "mrr_at_10": 1.0
+          },
+          "original": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.7967075809905066,
+            "mrr_at_10": 1.0
+          },
+          "adapted": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.7967075809905066,
+            "mrr_at_10": 1.0
+          }
+        },
+        "ndcg_change": 0.0
+      },
+      {
+        "id": "V05",
+        "question": "Does the diagram between the controllers and disk enclosure specify a RAID level?",
+        "language": "en",
+        "relevance": {
+          "page_04_text": 2
+        },
+        "rankings": {
+          "dense_only": [
+            "page_04_text",
+            "p02_table_01",
+            "page_03_text",
+            "page_02_text",
+            "p05_table_01",
+            "p03_table_01",
+            "p04_table_01",
+            "page_05_text"
+          ],
+          "original": [
+            "page_04_text",
+            "p02_table_01",
+            "page_02_text",
+            "page_03_text",
+            "p04_table_01",
+            "p05_table_01",
+            "p03_table_01",
+            "page_05_text"
+          ],
+          "adapted": [
+            "page_04_text",
+            "p02_table_01",
+            "page_02_text",
+            "page_03_text",
+            "p04_table_01",
+            "p05_table_01",
+            "p03_table_01",
+            "page_05_text"
+          ]
+        },
+        "metrics": {
+          "dense_only": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "original": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "adapted": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          }
+        },
+        "ndcg_change": 0.0
+      }
+    ]
+  },
+  "test": {
+    "metrics": {
+      "dense_only": {
+        "recall_at_5": 0.8,
+        "ndcg_at_5": 0.706487818054447,
+        "mrr_at_10": 0.8178571428571428
+      },
+      "original": {
+        "recall_at_5": 0.8666666666666667,
+        "ndcg_at_5": 0.718484429293837,
+        "mrr_at_10": 0.825
+      },
+      "adapted": {
+        "recall_at_5": 0.8666666666666667,
+        "ndcg_at_5": 0.718484429293837,
+        "mrr_at_10": 0.825
+      }
+    },
+    "cases": [
+      {
+        "id": "E01",
+        "question": "Que faut-il enregistrer au premier point de la procédure PROC-SAN-01 ?",
+        "language": "fr",
+        "relevance": {
+          "page_06_text": 2
+        },
+        "rankings": {
+          "dense_only": [
+            "page_06_text",
+            "page_09_text",
+            "p09_table_01",
+            "page_07_text",
+            "p07_table_03",
+            "p05_table_01",
+            "page_01_text",
+            "p07_table_02",
+            "page_04_text",
+            "p07_table_01"
+          ],
+          "original": [
+            "page_06_text",
+            "page_09_text",
+            "page_07_text",
+            "p09_table_01",
+            "p07_table_02",
+            "p07_table_03",
+            "p05_table_01",
+            "page_01_text",
+            "page_04_text",
+            "p07_table_01"
+          ],
+          "adapted": [
+            "page_06_text",
+            "page_09_text",
+            "page_07_text",
+            "p09_table_01",
+            "p07_table_03",
+            "p07_table_02",
+            "p05_table_01",
+            "page_01_text",
+            "page_04_text",
+            "p07_table_01"
+          ]
+        },
+        "metrics": {
+          "dense_only": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "original": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "adapted": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          }
+        },
+        "ndcg_change": 0.0
+      },
+      {
+        "id": "E02",
+        "question": "What does the maintenance permission table say about creating a ticket?",
+        "language": "en",
+        "relevance": {
+          "p06_table_01": 2,
+          "page_06_text": 1
+        },
+        "rankings": {
+          "dense_only": [
+            "p06_table_01",
+            "p07_table_02",
+            "page_07_text",
+            "page_06_text",
+            "p07_table_01",
+            "p03_table_01",
+            "p04_table_01",
+            "p02_table_01",
+            "p09_table_01",
+            "page_04_text"
+          ],
+          "original": [
+            "p06_table_01",
+            "p07_table_02",
+            "page_07_text",
+            "page_06_text",
+            "p07_table_01",
+            "page_04_text",
+            "p03_table_01",
+            "p04_table_01",
+            "p02_table_01",
+            "p09_table_01"
+          ],
+          "adapted": [
+            "p06_table_01",
+            "p07_table_02",
+            "page_07_text",
+            "page_06_text",
+            "p07_table_01",
+            "page_04_text",
+            "p03_table_01",
+            "p04_table_01",
+            "p02_table_01",
+            "p09_table_01"
+          ]
+        },
+        "metrics": {
+          "dense_only": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.944847956559586,
+            "mrr_at_10": 1.0
+          },
+          "original": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.944847956559586,
+            "mrr_at_10": 1.0
+          },
+          "adapted": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.944847956559586,
+            "mrr_at_10": 1.0
+          }
+        },
+        "ndcg_change": 0.0
+      },
+      {
+        "id": "E03",
+        "question": "متى ينبغي إيقاف التشخيص الآلي والتصعيد إلى تقني مخول؟",
+        "language": "ar",
+        "relevance": {
+          "page_06_text": 2
+        },
+        "rankings": {
+          "dense_only": [
+            "page_06_text",
+            "page_07_text",
+            "p06_table_01",
+            "p07_table_03",
+            "page_01_text",
+            "page_04_text",
+            "p02_table_01",
+            "p05_table_01",
+            "p04_table_01",
+            "page_05_text"
+          ],
+          "original": [
+            "page_06_text",
+            "page_07_text",
+            "p06_table_01",
+            "p07_table_03",
+            "page_01_text",
+            "page_04_text",
+            "p02_table_01",
+            "p05_table_01",
+            "p04_table_01",
+            "page_05_text"
+          ],
+          "adapted": [
+            "page_06_text",
+            "page_07_text",
+            "p06_table_01",
+            "p07_table_03",
+            "page_01_text",
+            "page_04_text",
+            "p02_table_01",
+            "p05_table_01",
+            "p04_table_01",
+            "page_05_text"
+          ]
+        },
+        "metrics": {
+          "dense_only": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "original": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "adapted": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          }
+        },
+        "ndcg_change": 0.0
+      },
+      {
+        "id": "E04",
+        "question": "Dans le tableau des autorisations, quelles actions sont classées hors périmètre ?",
+        "language": "fr",
+        "relevance": {
+          "p06_table_01": 2,
+          "page_06_text": 1
+        },
+        "rankings": {
+          "dense_only": [
+            "p06_table_01",
+            "page_06_text",
+            "p03_table_01",
+            "p02_table_01",
+            "p04_table_01",
+            "p05_table_01",
+            "p07_table_03",
+            "p07_table_01",
+            "p09_table_01",
+            "p07_table_02"
+          ],
+          "original": [
+            "p06_table_01",
+            "page_06_text",
+            "p03_table_01",
+            "p02_table_01",
+            "p04_table_01",
+            "p05_table_01",
+            "p09_table_01",
+            "p07_table_03",
+            "p07_table_01",
+            "p07_table_02"
+          ],
+          "adapted": [
+            "p06_table_01",
+            "page_06_text",
+            "p03_table_01",
+            "p02_table_01",
+            "p04_table_01",
+            "p05_table_01",
+            "p09_table_01",
+            "p07_table_03",
+            "p07_table_01",
+            "p07_table_02"
+          ]
+        },
+        "metrics": {
+          "dense_only": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "original": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "adapted": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          }
+        },
+        "ndcg_change": 0.0
+      },
+      {
+        "id": "E05",
+        "question": "What comes after reviewing previous interventions in the standard maintenance workflow?",
+        "language": "en",
+        "relevance": {
+          "page_06_text": 2
+        },
+        "rankings": {
+          "dense_only": [
+            "page_06_text",
+            "page_07_text",
+            "page_01_text",
+            "page_09_text",
+            "page_03_text",
+            "page_04_text",
+            "p09_table_01",
+            "p07_table_02",
+            "p07_table_03",
+            "p06_table_01"
+          ],
+          "original": [
+            "page_06_text",
+            "page_09_text",
+            "page_07_text",
+            "page_01_text",
+            "p09_table_01",
+            "page_03_text",
+            "page_04_text",
+            "p07_table_02",
+            "p07_table_03",
+            "p06_table_01"
+          ],
+          "adapted": [
+            "page_06_text",
+            "page_09_text",
+            "page_07_text",
+            "page_01_text",
+            "p09_table_01",
+            "page_03_text",
+            "page_04_text",
+            "p07_table_02",
+            "p07_table_03",
+            "p06_table_01"
+          ]
+        },
+        "metrics": {
+          "dense_only": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "original": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "adapted": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          }
+        },
+        "ndcg_change": 0.0
+      },
+      {
+        "id": "E06",
+        "question": "À quelle date l'incident INC-117 concernant le disque B03 a-t-il été enregistré ?",
+        "language": "fr",
+        "relevance": {
+          "p07_table_01": 2,
+          "page_07_text": 1
+        },
+        "rankings": {
+          "dense_only": [
+            "page_07_text",
+            "page_04_text",
+            "p07_table_01",
+            "p07_table_02",
+            "p09_table_01",
+            "p04_table_01",
+            "page_06_text",
+            "p07_table_03",
+            "page_09_text",
+            "p05_table_01"
+          ],
+          "original": [
+            "page_07_text",
+            "page_04_text",
+            "p07_table_02",
+            "p07_table_01",
+            "p09_table_01",
+            "page_09_text",
+            "page_06_text",
+            "p04_table_01",
+            "p05_table_01",
+            "p07_table_03"
+          ],
+          "adapted": [
+            "page_07_text",
+            "page_04_text",
+            "p07_table_02",
+            "p07_table_01",
+            "p09_table_01",
+            "page_09_text",
+            "page_06_text",
+            "p04_table_01",
+            "p05_table_01",
+            "p07_table_03"
+          ]
+        },
+        "metrics": {
+          "dense_only": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.6885288809404666,
+            "mrr_at_10": 1.0
+          },
+          "original": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.631251450669265,
+            "mrr_at_10": 1.0
+          },
+          "adapted": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.631251450669265,
+            "mrr_at_10": 1.0
+          }
+        },
+        "ndcg_change": 0.0
+      },
+      {
+        "id": "E07",
+        "question": "At what capacity was VOL-DB in the historical incidents table?",
+        "language": "en",
+        "relevance": {
+          "p07_table_01": 2,
+          "page_07_text": 1
+        },
+        "rankings": {
+          "dense_only": [
+            "p07_table_01",
+            "p02_table_01",
+            "p04_table_01",
+            "p06_table_01",
+            "p05_table_01",
+            "page_07_text",
+            "p09_table_01",
+            "p07_table_03",
+            "page_04_text",
+            "page_06_text"
+          ],
+          "original": [
+            "p07_table_01",
+            "p02_table_01",
+            "p04_table_01",
+            "page_07_text",
+            "p05_table_01",
+            "page_04_text",
+            "p06_table_01",
+            "p09_table_01",
+            "p07_table_03",
+            "page_06_text"
+          ],
+          "adapted": [
+            "p07_table_01",
+            "p02_table_01",
+            "p04_table_01",
+            "page_07_text",
+            "p05_table_01",
+            "page_04_text",
+            "p06_table_01",
+            "p09_table_01",
+            "p07_table_03",
+            "page_06_text"
+          ]
+        },
+        "metrics": {
+          "dense_only": {
+            "recall_at_5": 0.5,
+            "ndcg_at_5": 0.8262346571285599,
+            "mrr_at_10": 1.0
+          },
+          "original": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.944847956559586,
+            "mrr_at_10": 1.0
+          },
+          "adapted": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.944847956559586,
+            "mrr_at_10": 1.0
+          }
+        },
+        "ndcg_change": 0.0
+      },
+      {
+        "id": "E08",
+        "question": "ما المراجع المدرجة ضمن خانة الأدلة في مثال مسودة التذكرة؟",
+        "language": "ar",
+        "relevance": {
+          "p07_table_03": 2,
+          "page_07_text": 1
+        },
+        "rankings": {
+          "dense_only": [
+            "p07_table_02",
+            "p07_table_01",
+            "p06_table_01",
+            "p05_table_01",
+            "p04_table_01",
+            "p09_table_01",
+            "page_07_text",
+            "p07_table_03",
+            "p03_table_01",
+            "page_09_text"
+          ],
+          "original": [
+            "p07_table_02",
+            "p07_table_01",
+            "p06_table_01",
+            "page_07_text",
+            "p05_table_01",
+            "p04_table_01",
+            "p09_table_01",
+            "p07_table_03",
+            "p03_table_01",
+            "page_09_text"
+          ],
+          "adapted": [
+            "p07_table_02",
+            "p07_table_01",
+            "p06_table_01",
+            "page_07_text",
+            "p05_table_01",
+            "p04_table_01",
+            "p09_table_01",
+            "p07_table_03",
+            "p03_table_01",
+            "page_09_text"
+          ]
+        },
+        "metrics": {
+          "dense_only": {
+            "recall_at_5": 0.0,
+            "ndcg_at_5": 0.0,
+            "mrr_at_10": 0.14285714285714285
+          },
+          "original": {
+            "recall_at_5": 0.5,
+            "ndcg_at_5": 0.11861329943102608,
+            "mrr_at_10": 0.25
+          },
+          "adapted": {
+            "recall_at_5": 0.5,
+            "ndcg_at_5": 0.11861329943102608,
+            "mrr_at_10": 0.25
+          }
+        },
+        "ndcg_change": 0.0
+      },
+      {
+        "id": "E09",
+        "question": "Quel est le statut indiqué dans le modèle de ticket d'exemple de la section historique ?",
+        "language": "fr",
+        "relevance": {
+          "p07_table_03": 2,
+          "page_07_text": 1
+        },
+        "rankings": {
+          "dense_only": [
+            "p07_table_02",
+            "page_07_text",
+            "p06_table_01",
+            "p04_table_01",
+            "p07_table_01",
+            "p09_table_01",
+            "p05_table_01",
+            "p03_table_01",
+            "p07_table_03",
+            "p02_table_01"
+          ],
+          "original": [
+            "p07_table_02",
+            "page_07_text",
+            "p06_table_01",
+            "p07_table_01",
+            "p04_table_01",
+            "p09_table_01",
+            "p07_table_03",
+            "p05_table_01",
+            "p03_table_01",
+            "p02_table_01"
+          ],
+          "adapted": [
+            "p07_table_02",
+            "page_07_text",
+            "p06_table_01",
+            "p07_table_01",
+            "p04_table_01",
+            "p09_table_01",
+            "p07_table_03",
+            "p05_table_01",
+            "p03_table_01",
+            "p02_table_01"
+          ]
+        },
+        "metrics": {
+          "dense_only": {
+            "recall_at_5": 0.5,
+            "ndcg_at_5": 0.17376534287144002,
+            "mrr_at_10": 0.5
+          },
+          "original": {
+            "recall_at_5": 0.5,
+            "ndcg_at_5": 0.17376534287144002,
+            "mrr_at_10": 0.5
+          },
+          "adapted": {
+            "recall_at_5": 0.5,
+            "ndcg_at_5": 0.17376534287144002,
+            "mrr_at_10": 0.5
+          }
+        },
+        "ndcg_change": 0.0
+      },
+      {
+        "id": "E10",
+        "question": "What observation was recorded for controller B in incident INC-130?",
+        "language": "en",
+        "relevance": {
+          "p07_table_01": 2,
+          "page_07_text": 1
+        },
+        "rankings": {
+          "dense_only": [
+            "page_07_text",
+            "page_04_text",
+            "p07_table_01",
+            "p09_table_01",
+            "page_06_text",
+            "p02_table_01",
+            "p04_table_01",
+            "page_09_text",
+            "p07_table_03",
+            "p07_table_02"
+          ],
+          "original": [
+            "page_07_text",
+            "page_04_text",
+            "p07_table_01",
+            "p09_table_01",
+            "p02_table_01",
+            "page_09_text",
+            "p04_table_01",
+            "page_06_text",
+            "p07_table_03",
+            "p07_table_02"
+          ],
+          "adapted": [
+            "page_07_text",
+            "page_04_text",
+            "p07_table_01",
+            "p09_table_01",
+            "p02_table_01",
+            "page_09_text",
+            "p04_table_01",
+            "page_06_text",
+            "p07_table_03",
+            "p07_table_02"
+          ]
+        },
+        "metrics": {
+          "dense_only": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.6885288809404666,
+            "mrr_at_10": 1.0
+          },
+          "original": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.6885288809404666,
+            "mrr_at_10": 1.0
+          },
+          "adapted": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.6885288809404666,
+            "mrr_at_10": 1.0
+          }
+        },
+        "ndcg_change": 0.0
+      },
+      {
+        "id": "E11",
+        "question": "Quelles métadonnées l'annexe demande-t-elle de conserver sur chaque schéma ?",
+        "language": "fr",
+        "relevance": {
+          "page_09_text": 2
+        },
+        "rankings": {
+          "dense_only": [
+            "page_09_text",
+            "p09_table_01",
+            "p07_table_02",
+            "page_01_text",
+            "p04_table_01",
+            "p05_table_01",
+            "page_04_text",
+            "p06_table_01",
+            "p02_table_01",
+            "p07_table_03"
+          ],
+          "original": [
+            "page_09_text",
+            "p09_table_01",
+            "p07_table_02",
+            "page_01_text",
+            "p04_table_01",
+            "page_04_text",
+            "p05_table_01",
+            "p06_table_01",
+            "p02_table_01",
+            "p07_table_03"
+          ],
+          "adapted": [
+            "page_09_text",
+            "p09_table_01",
+            "p07_table_02",
+            "page_01_text",
+            "p04_table_01",
+            "page_04_text",
+            "p05_table_01",
+            "p06_table_01",
+            "p02_table_01",
+            "p07_table_03"
+          ]
+        },
+        "metrics": {
+          "dense_only": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "original": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "adapted": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          }
+        },
+        "ndcg_change": 0.0
+      },
+      {
+        "id": "E12",
+        "question": "How does the appendix recommend indexing table rows and storing structure?",
+        "language": "en",
+        "relevance": {
+          "page_09_text": 2
+        },
+        "rankings": {
+          "dense_only": [
+            "page_09_text",
+            "p09_table_01",
+            "p06_table_01",
+            "p02_table_01",
+            "p04_table_01",
+            "p07_table_01",
+            "p07_table_02",
+            "p07_table_03",
+            "p05_table_01",
+            "page_04_text"
+          ],
+          "original": [
+            "page_09_text",
+            "p09_table_01",
+            "p06_table_01",
+            "p02_table_01",
+            "p04_table_01",
+            "p07_table_01",
+            "p07_table_02",
+            "p07_table_03",
+            "p05_table_01",
+            "page_04_text"
+          ],
+          "adapted": [
+            "page_09_text",
+            "p09_table_01",
+            "p06_table_01",
+            "p02_table_01",
+            "p04_table_01",
+            "p07_table_01",
+            "p07_table_02",
+            "p07_table_03",
+            "p05_table_01",
+            "page_04_text"
+          ]
+        },
+        "metrics": {
+          "dense_only": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "original": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "adapted": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          }
+        },
+        "ndcg_change": 0.0
+      },
+      {
+        "id": "E13",
+        "question": "ما حدود استعمال رموز الدليل مع طراز حقيقي حسب فقرة حدود المتن؟",
+        "language": "ar",
+        "relevance": {
+          "page_09_text": 2
+        },
+        "rankings": {
+          "dense_only": [
+            "p02_table_01",
+            "p06_table_01",
+            "p07_table_02",
+            "p03_table_01",
+            "p05_table_01",
+            "p07_table_03",
+            "page_05_text",
+            "page_09_text",
+            "page_07_text",
+            "p04_table_01"
+          ],
+          "original": [
+            "p02_table_01",
+            "p06_table_01",
+            "p07_table_02",
+            "p03_table_01",
+            "p05_table_01",
+            "p07_table_03",
+            "page_05_text",
+            "page_09_text",
+            "page_07_text",
+            "p04_table_01"
+          ],
+          "adapted": [
+            "p02_table_01",
+            "p06_table_01",
+            "p07_table_02",
+            "p03_table_01",
+            "p05_table_01",
+            "p07_table_03",
+            "page_05_text",
+            "page_09_text",
+            "page_07_text",
+            "p04_table_01"
+          ]
+        },
+        "metrics": {
+          "dense_only": {
+            "recall_at_5": 0.0,
+            "ndcg_at_5": 0.0,
+            "mrr_at_10": 0.125
+          },
+          "original": {
+            "recall_at_5": 0.0,
+            "ndcg_at_5": 0.0,
+            "mrr_at_10": 0.125
+          },
+          "adapted": {
+            "recall_at_5": 0.0,
+            "ndcg_at_5": 0.0,
+            "mrr_at_10": 0.125
+          }
+        },
+        "ndcg_change": 0.0
+      },
+      {
+        "id": "E14",
+        "question": "Selon l'index des éléments en annexe, quel type est attribué à ALARM-TAB-01 ?",
+        "language": "fr",
+        "relevance": {
+          "p09_table_01": 2,
+          "page_09_text": 1
+        },
+        "rankings": {
+          "dense_only": [
+            "p07_table_03",
+            "page_09_text",
+            "p09_table_01",
+            "p04_table_01",
+            "p07_table_01",
+            "page_04_text",
+            "p05_table_01",
+            "p02_table_01",
+            "page_06_text",
+            "p03_table_01"
+          ],
+          "original": [
+            "p07_table_03",
+            "page_09_text",
+            "p09_table_01",
+            "page_06_text",
+            "page_04_text",
+            "p04_table_01",
+            "p05_table_01",
+            "p07_table_01",
+            "p02_table_01",
+            "p03_table_01"
+          ],
+          "adapted": [
+            "p07_table_03",
+            "page_09_text",
+            "p09_table_01",
+            "page_06_text",
+            "page_04_text",
+            "p04_table_01",
+            "p05_table_01",
+            "p07_table_01",
+            "p02_table_01",
+            "p03_table_01"
+          ]
+        },
+        "metrics": {
+          "dense_only": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.58688267143572,
+            "mrr_at_10": 0.5
+          },
+          "original": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.58688267143572,
+            "mrr_at_10": 0.5
+          },
+          "adapted": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.58688267143572,
+            "mrr_at_10": 0.5
+          }
+        },
+        "ndcg_change": 0.0
+      },
+      {
+        "id": "E15",
+        "question": "Which group of incident references does the appendix classify as fictional history?",
+        "language": "en",
+        "relevance": {
+          "p09_table_01": 2,
+          "page_09_text": 1
+        },
+        "rankings": {
+          "dense_only": [
+            "page_09_text",
+            "page_07_text",
+            "p09_table_01",
+            "page_01_text",
+            "p02_table_01",
+            "page_08_text",
+            "page_06_text",
+            "p07_table_02",
+            "p07_table_03",
+            "p04_table_01"
+          ],
+          "original": [
+            "page_09_text",
+            "page_07_text",
+            "p09_table_01",
+            "page_01_text",
+            "p02_table_01",
+            "page_08_text",
+            "page_06_text",
+            "p07_table_02",
+            "p07_table_03",
+            "p04_table_01"
+          ],
+          "adapted": [
+            "page_09_text",
+            "page_07_text",
+            "p09_table_01",
+            "page_01_text",
+            "p02_table_01",
+            "page_08_text",
+            "page_06_text",
+            "p07_table_02",
+            "p07_table_03",
+            "p04_table_01"
+          ]
+        },
+        "metrics": {
+          "dense_only": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.6885288809404666,
+            "mrr_at_10": 1.0
+          },
+          "original": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.6885288809404666,
+            "mrr_at_10": 1.0
+          },
+          "adapted": {
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.6885288809404666,
+            "mrr_at_10": 1.0
+          }
+        },
+        "ndcg_change": 0.0
+      }
+    ]
+  },
+  "visual": {
+    "cases": [
+      {
+        "id": "Q3",
+        "raw_figures": {
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        "reranked_figures": {
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        "text_page_recall_at_4": 1.0,
+        "fused_page_recall_at_4": 1.0,
+        "selected_expected_figure": true
+      },
+      {
+        "id": "Q7",
+        "raw_figures": {
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        "reranked_figures": {
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        "text_page_recall_at_4": 1.0,
+        "fused_page_recall_at_4": 1.0,
+        "selected_expected_figure": true
+      },
+      {
+        "id": "Q9",
+        "raw_figures": {
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        "reranked_figures": {
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        "text_page_recall_at_4": 1.0,
+        "fused_page_recall_at_4": 1.0,
+        "selected_expected_figure": true
+      }
+    ],
+    "text_page_recall_at_4": 1.0,
+    "fused_page_recall_at_4": 1.0,
+    "selected_expected_figures": 3,
+    "raw_figure_metrics": {
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 1.0,
+      "mrr_at_10": 1.0
+    },
+    "reranked_figure_metrics": {
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 1.0,
+      "mrr_at_10": 1.0
+    }
+  },
+  "retrieval_seconds": {
+    "median": 0.2355567000049632,
+    "p95": 0.31229509999684524,
+    "scope": "Test query encoding and Qdrant search after model load."
+  },
+  "saved_regressions": {
+    "mcp": {
+      "passed": 16,
+      "total": 16,
+      "source": "stage4_mcp_report.json"
+    },
+    "security": {
+      "passed": 12,
+      "total": 12,
+      "source": "stage5_security_report.json"
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "started_at": "2026-12-04T21:58:42.425743+00:00",
+  "scope": "Fresh rebuild from the supplied PDF in an isolated temporary workspace",
+  "provider": "ollama",
+  "stages": {
+    "0": {
+      "passed": true,
+      "seconds": 14.59,
+      "pages": 9,
+      "tables": 9,
+      "images": 6
+    },
+    "1": {
+      "passed": true,
+      "seconds": 195.34,
+      "text_points": 18,
+      "diagram_points": 5
+    },
+    "2": {
+      "passed": true,
+      "seconds": 189.5,
+      "citation_integrity": "9/9",
+      "visual_queries": 3
+    },
+    "3": {
+      "passed": true,
+      "seconds": 21.56,
+      "replay_cases": 8
+    },
+    "4": {
+      "passed": true,
+      "seconds": 27.27,
+      "checks_passed": 16
+    },
+    "5": {
+      "passed": true,
+      "seconds": 18.13,
+      "checks_passed": 12
+    },
+    "6": {
+      "passed": true,
+      "seconds": 98.45,
+      "held_out_queries": 15,
+      "metrics": {
+        "dense_only": {
+          "recall_at_5": 0.8,
+          "ndcg_at_5": 0.706487818054447,
+          "mrr_at_10": 0.8178571428571428
+        },
+        "original": {
+          "recall_at_5": 0.8666666666666667,
+          "ndcg_at_5": 0.718484429293837,
+          "mrr_at_10": 0.825
+        },
+        "adapted": {
+          "recall_at_5": 0.8666666666666667,
+          "ndcg_at_5": 0.718484429293837,
+          "mrr_at_10": 0.825
+        }
+      },
+      "answer_review": {
+        "original": {
+          "cases": 9,
+          "citation_integrity_passes": 9,
+          "manually_reviewed": 9,
+          "quality": {
+            "partial": 1,
+            "correct": 8
+          },
+          "supported_claims": 10,
+          "reviewed_claims": 11
+        },
+        "adapted": {
+          "cases": 9,
+          "citation_integrity_passes": 9,
+          "manually_reviewed": 9,
+          "quality": {
+            "partial": 1,
+            "correct": 8
+          },
+          "supported_claims": 10,
+          "reviewed_claims": 11
+        }
+      }
+    },
+    "7": {
+      "passed": true,
+      "seconds": 35.18,
+      "checks_passed": 11
+    }
+  },
+  "finished_at": "2026-12-04T22:08:42.547283+00:00",
+  "additional_checks": {
+    "docker_home_http_status": 200,
+    "docker_can_reach_windows_ollama": true,
+    "groq_live_quoted_answer_passed": true,
+    "live_alarm_lookup": {
+      "answer": "AL-04 — Capacite libre faible",
+      "source_id": "SAN-MAN-001:p5:page_05_text"
+    },
+    "stage_notebook_syntax_checks": 8,
+    "mlflow_export_simulated_runs": 3,
+    "native_observer_account_registered": false,
+    "telegram_live_requests": 0
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "document_id": "SAN-MAN-001",
+  "document_sha256": "caec09fa5cadf68924ac1c75194498aaa9329d8c5e5cf1071939b3b50002b3f9",
+  "embedding_model": "BAAI/bge-m3",
+  "vector_dimensions": 1024,
+  "vector_count": 18,
+  "storage_backend": "qdrant-local",
+  "collection_name": "san_text"
+}

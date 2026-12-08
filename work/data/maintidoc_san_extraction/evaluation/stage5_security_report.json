@@ -1,0 +1,17 @@
+{
+  "scope": "local demo; model response simulated",
+  "checks": {
+    "invalid_password_denied": true,
+    "salted_password_storage": true,
+    "unauthorized_manual_request_denied_before_search": true,
+    "unauthorized_citation_denied": true,
+    "authorized_page_and_image_opened": true,
+    "read_only_role_cannot_write": true,
+    "qdrant_filters_document_and_version_before_ranking": true,
+    "image_paths_confined": true,
+    "mcp_text_does_not_trigger_an_action": true,
+    "text_and_ocr_cannot_assign_tools_or_change_operation": true,
+    "human_approval_required": true,
+    "minimal_audit_metadata": true
+  }
+}

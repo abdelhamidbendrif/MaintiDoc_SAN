@@ -1,0 +1,56 @@
+{
+  "a2be5cdc00d808e2418c14d90cc48967638d18576627c10146229e3e4d05ad5c": {
+    "id": "Q1",
+    "quality": "partial",
+    "supported_claims": 0,
+    "note": "The quote identifies controllers A and B. It omits the added conceptual high-availability detail, which appears elsewhere on the page."
+  },
+  "8415950a699c3685794bf3f0c84b03c2ecd4f70c7d3013be1c5417bae3235733": {
+    "id": "Q2",
+    "quality": "correct",
+    "supported_claims": 1,
+    "note": "The cited alarm row identifies AL-04 as low free capacity."
+  },
+  "d9c58a596a442dcf6a4fb36b4cabec0e89e5e8ee5fa10a417e60aea14ff1f329": {
+    "id": "Q3",
+    "quality": "correct",
+    "supported_claims": 1,
+    "note": "The page 3 caption identifies FIG-02 as the two independent paths."
+  },
+  "d19060218989bc48a5d2691df96cc010259305ef45d8cb367177cb52b1466320": {
+    "id": "Q4",
+    "quality": "correct",
+    "supported_claims": 3,
+    "note": "The three quoted alarm meanings match the orange rows. Asking for the displayed code leaves the cause open."
+  },
+  "fdd5ed1ee8174a4028c81b23fe5af8c11e4f421b8bbdd3252a5dff931f0d7c12": {
+    "id": "Q5",
+    "quality": "correct",
+    "supported_claims": 1,
+    "note": "The excerpt explicitly says the RAID details are unspecified."
+  },
+  "ba599a5679e76987c2e6a3ec15ab762be0488a183712d2c3f036c80df62d2a66": {
+    "id": "Q6",
+    "quality": "correct",
+    "supported_claims": 1,
+    "note": "The cited alarm row identifies AL-04 as low free capacity."
+  },
+  "8cec5acef46aa98285a8f7d390b9d0e36f96261ee4617a77b0de035d15f92e5f": {
+    "id": "Q7",
+    "quality": "correct",
+    "supported_claims": 1,
+    "note": "The page 3 caption identifies FIG-02 as the two independent paths."
+  },
+  "e8824b1adb62efd303d2efe17fd13d146e3e5a5b7f7614d60dc9024b408f9cd6": {
+    "id": "Q8",
+    "quality": "correct",
+    "supported_claims": 1,
+    "note": "The authorization table requires human approval before creating a ticket."
+  },
+  "6bd242a1c90514303cf06f06ee223e60163123987f6a2afac16979e5292adee4": {
+    "id": "Q9",
+    "quality": "correct",
+    "supported_claims": 1,
+    "note": "The page 6 caption identifies the diagram of the alert workflow."
+  }
+}

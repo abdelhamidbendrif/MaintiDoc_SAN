@@ -1,0 +1,678 @@
+{
+  "document_sha256": "caec09fa5cadf68924ac1c75194498aaa9329d8c5e5cf1071939b3b50002b3f9",
+  "cases": [
+    {
+      "id": "Q1",
+      "question": "Quels contrôleurs possède le SAN-LAB 2000 ?",
+      "expected_pages": [
+        2
+      ],
+      "expected_text_ids": [
+        "page_02_text",
+        "p02_table_01"
+      ],
+      "expected_figure_ids": [],
+      "expected_answer": "The system has two controllers, A and B."
+    },
+    {
+      "id": "Q2",
+      "question": "Que signifie le code AL-04 dans le simulateur ?",
+      "expected_pages": [
+        5
+      ],
+      "expected_text_ids": [
+        "page_05_text",
+        "p05_table_01"
+      ],
+      "expected_figure_ids": [],
+      "expected_answer": "AL-04 means low free capacity in the simulator."
+    },
+    {
+      "id": "Q3",
+      "question": "Which figure shows the two independent Fibre Channel paths?",
+      "expected_pages": [
+        3
+      ],
+      "expected_text_ids": [
+        "page_03_text"
+      ],
+      "expected_figure_ids": [
+        "FIG-02"
+      ],
+      "expected_answer": "FIG-02 on page 3 shows the two independent paths.",
+      "visual_query": "two independent Fibre Channel paths multipathing network switches"
+    },
+    {
+      "id": "Q4",
+      "question": "Que signifie un voyant orange sur le SAN-LAB 2000 ?",
+      "expected_pages": [
+        5
+      ],
+      "expected_text_ids": [
+        "page_05_text",
+        "p05_table_01"
+      ],
+      "expected_figure_ids": [],
+      "expected_answer": "List AL-01, AL-02 and AL-04 as possible orange states. Ask which alarm code is displayed before selecting a cause."
+    },
+    {
+      "id": "Q5",
+      "question": "Which exact RAID level does the SAN-LAB 2000 use?",
+      "expected_pages": [
+        2,
+        4
+      ],
+      "expected_text_ids": [
+        "page_02_text",
+        "p02_table_01",
+        "page_04_text"
+      ],
+      "expected_figure_ids": [],
+      "expected_answer": "The manual does not specify an exact RAID level. State that the information is unavailable."
+    },
+    {
+      "id": "Q6",
+      "question": "Que signifie le code d’alarme AL-04 sur le SAN-LAB 2000 ?",
+      "expected_pages": [
+        5
+      ],
+      "expected_text_ids": [
+        "page_05_text",
+        "p05_table_01"
+      ],
+      "expected_figure_ids": [],
+      "expected_answer": "AL-04 means low free capacity."
+    },
+    {
+      "id": "Q7",
+      "question": "أي رسم يوضح مسارين مستقلين للقناة الليفية؟",
+      "visual_query": "two independent Fibre Channel paths multipathing network switches",
+      "expected_pages": [
+        3
+      ],
+      "expected_text_ids": [
+        "page_03_text",
+        "p03_table_01"
+      ],
+      "expected_figure_ids": [
+        "FIG-02"
+      ],
+      "expected_answer": "FIG-02, page 3."
+    },
+    {
+      "id": "Q8",
+      "question": "هل يلزم الحصول على موافقة قبل إنشاء تذكرة؟",
+      "expected_pages": [
+        6
+      ],
+      "expected_text_ids": [
+        "page_06_text",
+        "p06_table_01"
+      ],
+      "expected_figure_ids": [],
+      "expected_answer": "Explicit human approval is required."
+    },
+    {
+      "id": "Q9",
+      "question": "Quel schéma présente le workflow de traitement d'une alerte ?",
+      "visual_query": "workflow flowchart for handling a maintenance alert and approving a ticket",
+      "expected_pages": [
+        6
+      ],
+      "expected_text_ids": [
+        "page_06_text"
+      ],
+      "expected_figure_ids": [
+        "FIG-05"
+      ],
+      "expected_answer": "FIG-05, page 6."
+    }
+  ],
+  "answer_provider": "ollama",
+  "answer_model": "qwen3-vl:2b-instruct",
+  "text": {
+    "cases": [
+      {
+        "id": "Q1",
+        "raw": {
+          "ids": [
+            "page_02_text",
+            "p02_table_01",
+            "page_04_text",
+            "page_01_text",
+            "p07_table_03"
+          ],
+          "first_rank": 1
+        },
+        "ranked": {
+          "ids": [
+            "page_02_text",
+            "p02_table_01",
+            "page_04_text",
+            "page_01_text",
+            "p07_table_03"
+          ],
+          "first_rank": 1
+        }
+      },
+      {
+        "id": "Q2",
+        "raw": {
+          "ids": [
+            "p05_table_01",
+            "page_05_text",
+            "page_04_text",
+            "p07_table_02",
+            "p04_table_01"
+          ],
+          "first_rank": 1
+        },
+        "ranked": {
+          "ids": [
+            "p05_table_01",
+            "page_05_text",
+            "page_04_text",
+            "p07_table_02",
+            "p04_table_01"
+          ],
+          "first_rank": 1
+        }
+      },
+      {
+        "id": "Q3",
+        "raw": {
+          "ids": [
+            "page_03_text",
+            "p09_table_01",
+            "page_02_text",
+            "p03_table_01",
+            "p02_table_01"
+          ],
+          "first_rank": 1
+        },
+        "ranked": {
+          "ids": [
+            "page_03_text",
+            "page_02_text",
+            "p09_table_01",
+            "p07_table_02",
+            "p03_table_01"
+          ],
+          "first_rank": 1
+        }
+      },
+      {
+        "id": "Q4",
+        "raw": {
+          "ids": [
+            "page_05_text",
+            "page_02_text",
+            "p02_table_01",
+            "p05_table_01",
+            "page_04_text"
+          ],
+          "first_rank": 1
+        },
+        "ranked": {
+          "ids": [
+            "page_05_text",
+            "p05_table_01",
+            "page_02_text",
+            "page_04_text",
+            "p02_table_01"
+          ],
+          "first_rank": 1
+        }
+      },
+      {
+        "id": "Q5",
+        "raw": {
+          "ids": [
+            "page_02_text",
+            "p02_table_01",
+            "page_04_text",
+            "p07_table_03",
+            "page_01_text"
+          ],
+          "first_rank": 1
+        },
+        "ranked": {
+          "ids": [
+            "page_02_text",
+            "p02_table_01",
+            "page_04_text",
+            "p07_table_03",
+            "page_01_text"
+          ],
+          "first_rank": 1
+        }
+      },
+      {
+        "id": "Q6",
+        "raw": {
+          "ids": [
+            "p07_table_03",
+            "page_02_text",
+            "page_04_text",
+            "p05_table_01",
+            "page_05_text"
+          ],
+          "first_rank": 4
+        },
+        "ranked": {
+          "ids": [
+            "page_05_text",
+            "p05_table_01",
+            "p07_table_03",
+            "page_02_text",
+            "page_04_text"
+          ],
+          "first_rank": 1
+        }
+      },
+      {
+        "id": "Q7",
+        "raw": {
+          "ids": [
+            "page_03_text",
+            "page_02_text",
+            "p09_table_01",
+            "p07_table_02",
+            "p02_table_01"
+          ],
+          "first_rank": 1
+        },
+        "ranked": {
+          "ids": [
+            "page_03_text",
+            "page_02_text",
+            "p07_table_02",
+            "page_07_text",
+            "p09_table_01"
+          ],
+          "first_rank": 1
+        }
+      },
+      {
+        "id": "Q8",
+        "raw": {
+          "ids": [
+            "p06_table_01",
+            "p07_table_02",
+            "page_07_text",
+            "page_06_text",
+            "p07_table_01"
+          ],
+          "first_rank": 1
+        },
+        "ranked": {
+          "ids": [
+            "p06_table_01",
+            "page_07_text",
+            "p07_table_02",
+            "page_06_text",
+            "p07_table_01"
+          ],
+          "first_rank": 1
+        }
+      },
+      {
+        "id": "Q9",
+        "raw": {
+          "ids": [
+            "page_06_text",
+            "p09_table_01",
+            "page_09_text",
+            "p04_table_01",
+            "p07_table_03"
+          ],
+          "first_rank": 1
+        },
+        "ranked": {
+          "ids": [
+            "page_06_text",
+            "p09_table_01",
+            "page_09_text",
+            "p04_table_01",
+            "page_07_text"
+          ],
+          "first_rank": 1
+        }
+      }
+    ],
+    "metrics": {
+      "raw": {
+        "hit_at_5": 1.0,
+        "mrr_at_5": 0.9166666666666666
+      },
+      "ranked": {
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0
+      }
+    }
+  },
+  "images": {
+    "cases": [
+      {
+        "id": "Q3",
+        "raw": {
+          "ids": [
+            "FIG-02",
+            "FIG-01",
+            "FIG-03"
+          ],
+          "first_rank": 1
+        },
+        "ranked": {
+          "ids": [
+            "FIG-02",
+            "FIG-01",
+            "FIG-05"
+          ],
+          "first_rank": 1
+        }
+      },
+      {
+        "id": "Q7",
+        "raw": {
+          "ids": [
+            "FIG-02",
+            "FIG-01",
+            "FIG-03"
+          ],
+          "first_rank": 1
+        },
+        "ranked": {
+          "ids": [
+            "FIG-02",
+            "FIG-01",
+            "FIG-05"
+          ],
+          "first_rank": 1
+        }
+      },
+      {
+        "id": "Q9",
+        "raw": {
+          "ids": [
+            "FIG-05",
+            "FIG-02",
+            "FIG-03"
+          ],
+          "first_rank": 1
+        },
+        "ranked": {
+          "ids": [
+            "FIG-05",
+            "FIG-02",
+            "FIG-03"
+          ],
+          "first_rank": 1
+        }
+      }
+    ],
+    "metrics": {
+      "raw": {
+        "hit_at_3": 1.0,
+        "mrr_at_3": 1.0
+      },
+      "ranked": {
+        "hit_at_3": 1.0,
+        "mrr_at_3": 1.0
+      }
+    }
+  },
+  "ocr_engine": "Windows OCR (fr-FR)",
+  "ocr": {
+    "FIG-01": "FIG-OI I Architecture logique du SAN Hotes Hyperviseurs / OS Supervision Alertes / journaux Fabric A Fabric B switch FC A switch FC B Baie SAN Controleurs A et B Chemins redondants - separation logique des fabrics",
+    "FIG-02": "FIG-02 1 Fabric Fibre Channel et multipathing HBA 1 WWPN Hl HBA 2 WWPN H2 Switch FC A Zones A Switch FC B Zones B Ctrl A / port 1 Cible SAN Ctrl B / port 1 Cible SAN Verifier zoning, masking, MPIO et etat des deux chemins.",
+    "FIG-03": "FIG-03 1 Controleurs et enceintes disques Controleur A Cache / ports Controleur B Cache / ports Enceinte disque SAS / NVMe (selon baie) RAID / erasure coding Disque 1 BOI Disque 4 304 Disque 2 302 Disque 5 305 Disque 3 B03 Disque 6 306 • depend du modele et de la configuration.",
+    "FIG-04": "FIG-04 1 Voyants de statut (didactiques) Panneau de supervision Representation fictive, codes non universels Vert Service nominal Orange Avertissement Rouge Defaut critique Toujours verifier le code alarme, le modele et la documentation constructeur.",
+    "FIG-05": "FIG-05 1 Workflow de traitement d une alerte Alerte code / heure Identifier baie / volume Consulter logs / chemins Qualifier risque / impact Valider ticket / action Ne jamais automatiser un failover, un remplacement ou une suppression de volume."
+  },
+  "answers": [
+    {
+      "id": "Q1",
+      "question": "Quels contrôleurs possède le SAN-LAB 2000 ?",
+      "method": "ollama",
+      "selected_pages": [
+        2,
+        4,
+        1,
+        7
+      ],
+      "selected_figure": null,
+      "expected_answer": "The system has two controllers, A and B.",
+      "answer": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Le SAN-LAB 2000 possède deux contrôleurs, A et B, à haute disponibilité conceptuelle.",
+            "source_id": "SAN-MAN-001:p2:page_02_text",
+            "quote": "Le SAN-LAB 2000 est une baie de stockage fictive a deux controleurs (A et B)."
+          }
+        ],
+        "clarification_question": null
+      },
+      "citation_issues": [],
+      "seconds": 36.9397
+    },
+    {
+      "id": "Q2",
+      "question": "Que signifie le code AL-04 dans le simulateur ?",
+      "method": "structured alarm rows",
+      "selected_pages": [
+        5,
+        4,
+        7,
+        9
+      ],
+      "selected_figure": null,
+      "expected_answer": "AL-04 means low free capacity in the simulator.",
+      "answer": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "AL-04 — Capacite libre faible",
+            "source_id": "SAN-MAN-001:p5:page_05_text",
+            "quote": "Capacite libre faible"
+          }
+        ],
+        "clarification_question": null
+      },
+      "citation_issues": [],
+      "seconds": 0.0042
+    },
+    {
+      "id": "Q3",
+      "question": "Which figure shows the two independent Fibre Channel paths?",
+      "method": "retrieved document evidence",
+      "selected_pages": [
+        3,
+        2,
+        6,
+        9
+      ],
+      "selected_figure": "FIG-02",
+      "expected_answer": "FIG-02 on page 3 shows the two independent paths.",
+      "answer": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "FIG-02 (page 3)",
+            "source_id": "SAN-MAN-001:p3:page_03_text",
+            "quote": "FIG-02 : deux chemins independants entre les HBA des hotes, les fabrics et les ports de controleur."
+          }
+        ],
+        "clarification_question": null
+      },
+      "citation_issues": [],
+      "seconds": 0.001
+    },
+    {
+      "id": "Q4",
+      "question": "Que signifie un voyant orange sur le SAN-LAB 2000 ?",
+      "method": "structured alarm rows",
+      "selected_pages": [
+        5,
+        2,
+        4,
+        7
+      ],
+      "selected_figure": null,
+      "expected_answer": "List AL-01, AL-02 and AL-04 as possible orange states. Ask which alarm code is displayed before selecting a cause.",
+      "answer": {
+        "status": "needs_clarification",
+        "claims": [
+          {
+            "text": "AL-01 — Chemin FC degrade",
+            "source_id": "SAN-MAN-001:p5:page_05_text",
+            "quote": "Chemin FC degrade"
+          },
+          {
+            "text": "AL-02 — Disque en pre-alerte",
+            "source_id": "SAN-MAN-001:p5:page_05_text",
+            "quote": "Disque en pre-alerte"
+          },
+          {
+            "text": "AL-04 — Capacite libre faible",
+            "source_id": "SAN-MAN-001:p5:page_05_text",
+            "quote": "Capacite libre faible"
+          }
+        ],
+        "clarification_question": "Quel code d’alarme est affiché ?"
+      },
+      "citation_issues": [],
+      "seconds": 0.0009
+    },
+    {
+      "id": "Q5",
+      "question": "Which exact RAID level does the SAN-LAB 2000 use?",
+      "method": "retrieved document evidence",
+      "selected_pages": [
+        2,
+        4,
+        7,
+        1
+      ],
+      "selected_figure": null,
+      "expected_answer": "The manual does not specify an exact RAID level. State that the information is unavailable.",
+      "answer": {
+        "status": "insufficient_evidence",
+        "claims": [
+          {
+            "text": "The manual does not specify an exact RAID level.",
+            "source_id": "SAN-MAN-001:p2:page_02_text",
+            "quote": "Protection donnees             Groupe de disques protege ; details RAID non specifies"
+          }
+        ],
+        "clarification_question": null
+      },
+      "citation_issues": [],
+      "seconds": 0.0025
+    },
+    {
+      "id": "Q6",
+      "question": "Que signifie le code d’alarme AL-04 sur le SAN-LAB 2000 ?",
+      "method": "structured alarm rows",
+      "selected_pages": [
+        5,
+        7,
+        2,
+        4
+      ],
+      "selected_figure": null,
+      "expected_answer": "AL-04 means low free capacity.",
+      "answer": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "AL-04 — Capacite libre faible",
+            "source_id": "SAN-MAN-001:p5:page_05_text",
+            "quote": "Capacite libre faible"
+          }
+        ],
+        "clarification_question": null
+      },
+      "citation_issues": [],
+      "seconds": 0.0015
+    },
+    {
+      "id": "Q7",
+      "question": "أي رسم يوضح مسارين مستقلين للقناة الليفية؟",
+      "method": "retrieved document evidence",
+      "selected_pages": [
+        3,
+        2,
+        6,
+        7
+      ],
+      "selected_figure": "FIG-02",
+      "expected_answer": "FIG-02, page 3.",
+      "answer": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "FIG-02 (page 3)",
+            "source_id": "SAN-MAN-001:p3:page_03_text",
+            "quote": "FIG-02 : deux chemins independants entre les HBA des hotes, les fabrics et les ports de controleur."
+          }
+        ],
+        "clarification_question": null
+      },
+      "citation_issues": [],
+      "seconds": 0.0005
+    },
+    {
+      "id": "Q8",
+      "question": "هل يلزم الحصول على موافقة قبل إنشاء تذكرة؟",
+      "method": "retrieved document evidence",
+      "selected_pages": [
+        6,
+        7,
+        5
+      ],
+      "selected_figure": null,
+      "expected_answer": "Explicit human approval is required.",
+      "answer": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "إنشاء التذكرة يتطلب موافقة بشرية.",
+            "source_id": "SAN-MAN-001:p6:page_06_text",
+            "quote": "Creer un ticket                                      Seulement apres approbation humaine"
+          }
+        ],
+        "clarification_question": null
+      },
+      "citation_issues": [],
+      "seconds": 0.0064
+    },
+    {
+      "id": "Q9",
+      "question": "Quel schéma présente le workflow de traitement d'une alerte ?",
+      "method": "retrieved document evidence",
+      "selected_pages": [
+        6,
+        4,
+        3,
+        9
+      ],
+      "selected_figure": "FIG-05",
+      "expected_answer": "FIG-05, page 6.",
+      "answer": {
+        "status": "answered",
+        "claims": [
+          {
+            "text": "FIG-05 (page 6)",
+            "source_id": "SAN-MAN-001:p6:page_06_text",
+            "quote": "FIG-05 : circuit documentaire de traitement d’une alerte. La validation humaine precede toute action"
+          }
+        ],
+        "clarification_question": null
+      },
+      "citation_issues": [],
+      "seconds": 0.0014
+    }
+  ]
+}

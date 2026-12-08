@@ -1,0 +1,499 @@
+{
+  "document_sha256": "caec09fa5cadf68924ac1c75194498aaa9329d8c5e5cf1071939b3b50002b3f9",
+  "benchmark_sha256": "028a651cb8b167746c99fdc5c9e2c39765e7d0182ce8cae15b58c00f6bb85a9f",
+  "answer_provider": "ollama",
+  "answer_model": "qwen3-vl:2b-instruct",
+  "scope": "Stage 2 regression questions and identical six-candidate text pools.",
+  "runs": {
+    "original": [
+      {
+        "id": "Q1",
+        "question": "Quels contrôleurs possède le SAN-LAB 2000 ?",
+        "method": "ollama",
+        "selected_pages": [
+          2,
+          4,
+          1,
+          7
+        ],
+        "selected_figure": null,
+        "expected_answer": "The system has two controllers, A and B.",
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "Le SAN-LAB 2000 possède deux contrôleurs, A et B, à haute disponibilité conceptuelle.",
+              "source_id": "SAN-MAN-001:p2:page_02_text",
+              "quote": "Le SAN-LAB 2000 est une baie de stockage fictive a deux controleurs (A et B)."
+            }
+          ],
+          "clarification_question": null
+        },
+        "citation_issues": [],
+        "seconds": 38.0886
+      },
+      {
+        "id": "Q2",
+        "question": "Que signifie le code AL-04 dans le simulateur ?",
+        "method": "structured alarm rows",
+        "selected_pages": [
+          5,
+          4,
+          7,
+          9
+        ],
+        "selected_figure": null,
+        "expected_answer": "AL-04 means low free capacity in the simulator.",
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "AL-04 — Capacite libre faible",
+              "source_id": "SAN-MAN-001:p5:page_05_text",
+              "quote": "Capacite libre faible"
+            }
+          ],
+          "clarification_question": null
+        },
+        "citation_issues": [],
+        "seconds": 0.0016
+      },
+      {
+        "id": "Q3",
+        "question": "Which figure shows the two independent Fibre Channel paths?",
+        "method": "retrieved document evidence",
+        "selected_pages": [
+          3,
+          2,
+          6,
+          9
+        ],
+        "selected_figure": "FIG-02",
+        "expected_answer": "FIG-02 on page 3 shows the two independent paths.",
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "FIG-02 (page 3)",
+              "source_id": "SAN-MAN-001:p3:page_03_text",
+              "quote": "FIG-02 : deux chemins independants entre les HBA des hotes, les fabrics et les ports de controleur."
+            }
+          ],
+          "clarification_question": null
+        },
+        "citation_issues": [],
+        "seconds": 0.0009
+      },
+      {
+        "id": "Q4",
+        "question": "Que signifie un voyant orange sur le SAN-LAB 2000 ?",
+        "method": "structured alarm rows",
+        "selected_pages": [
+          5,
+          2,
+          4,
+          7
+        ],
+        "selected_figure": null,
+        "expected_answer": "List AL-01, AL-02 and AL-04 as possible orange states. Ask which alarm code is displayed before selecting a cause.",
+        "answer": {
+          "status": "needs_clarification",
+          "claims": [
+            {
+              "text": "AL-01 — Chemin FC degrade",
+              "source_id": "SAN-MAN-001:p5:page_05_text",
+              "quote": "Chemin FC degrade"
+            },
+            {
+              "text": "AL-02 — Disque en pre-alerte",
+              "source_id": "SAN-MAN-001:p5:page_05_text",
+              "quote": "Disque en pre-alerte"
+            },
+            {
+              "text": "AL-04 — Capacite libre faible",
+              "source_id": "SAN-MAN-001:p5:page_05_text",
+              "quote": "Capacite libre faible"
+            }
+          ],
+          "clarification_question": "Quel code d’alarme est affiché ?"
+        },
+        "citation_issues": [],
+        "seconds": 0.0005
+      },
+      {
+        "id": "Q5",
+        "question": "Which exact RAID level does the SAN-LAB 2000 use?",
+        "method": "retrieved document evidence",
+        "selected_pages": [
+          2,
+          4,
+          7,
+          1
+        ],
+        "selected_figure": null,
+        "expected_answer": "The manual does not specify an exact RAID level. State that the information is unavailable.",
+        "answer": {
+          "status": "insufficient_evidence",
+          "claims": [
+            {
+              "text": "The manual does not specify an exact RAID level.",
+              "source_id": "SAN-MAN-001:p2:page_02_text",
+              "quote": "Protection donnees             Groupe de disques protege ; details RAID non specifies"
+            }
+          ],
+          "clarification_question": null
+        },
+        "citation_issues": [],
+        "seconds": 0.0009
+      },
+      {
+        "id": "Q6",
+        "question": "Que signifie le code d’alarme AL-04 sur le SAN-LAB 2000 ?",
+        "method": "structured alarm rows",
+        "selected_pages": [
+          5,
+          7,
+          2,
+          4
+        ],
+        "selected_figure": null,
+        "expected_answer": "AL-04 means low free capacity.",
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "AL-04 — Capacite libre faible",
+              "source_id": "SAN-MAN-001:p5:page_05_text",
+              "quote": "Capacite libre faible"
+            }
+          ],
+          "clarification_question": null
+        },
+        "citation_issues": [],
+        "seconds": 0.0007
+      },
+      {
+        "id": "Q7",
+        "question": "أي رسم يوضح مسارين مستقلين للقناة الليفية؟",
+        "method": "retrieved document evidence",
+        "selected_pages": [
+          3,
+          2,
+          6,
+          7
+        ],
+        "selected_figure": "FIG-02",
+        "expected_answer": "FIG-02, page 3.",
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "FIG-02 (page 3)",
+              "source_id": "SAN-MAN-001:p3:page_03_text",
+              "quote": "FIG-02 : deux chemins independants entre les HBA des hotes, les fabrics et les ports de controleur."
+            }
+          ],
+          "clarification_question": null
+        },
+        "citation_issues": [],
+        "seconds": 0.0003
+      },
+      {
+        "id": "Q8",
+        "question": "هل يلزم الحصول على موافقة قبل إنشاء تذكرة؟",
+        "method": "retrieved document evidence",
+        "selected_pages": [
+          6,
+          7,
+          5
+        ],
+        "selected_figure": null,
+        "expected_answer": "Explicit human approval is required.",
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "إنشاء التذكرة يتطلب موافقة بشرية.",
+              "source_id": "SAN-MAN-001:p6:page_06_text",
+              "quote": "Creer un ticket                                      Seulement apres approbation humaine"
+            }
+          ],
+          "clarification_question": null
+        },
+        "citation_issues": [],
+        "seconds": 0.0018
+      },
+      {
+        "id": "Q9",
+        "question": "Quel schéma présente le workflow de traitement d'une alerte ?",
+        "method": "retrieved document evidence",
+        "selected_pages": [
+          6,
+          4,
+          3,
+          9
+        ],
+        "selected_figure": "FIG-05",
+        "expected_answer": "FIG-05, page 6.",
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "FIG-05 (page 6)",
+              "source_id": "SAN-MAN-001:p6:page_06_text",
+              "quote": "FIG-05 : circuit documentaire de traitement d’une alerte. La validation humaine precede toute action"
+            }
+          ],
+          "clarification_question": null
+        },
+        "citation_issues": [],
+        "seconds": 0.0004
+      }
+    ],
+    "adapted": [
+      {
+        "id": "Q1",
+        "question": "Quels contrôleurs possède le SAN-LAB 2000 ?",
+        "method": "ollama",
+        "selected_pages": [
+          2,
+          4,
+          1,
+          7
+        ],
+        "selected_figure": null,
+        "expected_answer": "The system has two controllers, A and B.",
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "Le SAN-LAB 2000 possède deux contrôleurs, A et B, à haute disponibilité conceptuelle.",
+              "source_id": "SAN-MAN-001:p2:page_02_text",
+              "quote": "Le SAN-LAB 2000 est une baie de stockage fictive a deux controleurs (A et B)."
+            }
+          ],
+          "clarification_question": null
+        },
+        "citation_issues": [],
+        "seconds": 17.9992
+      },
+      {
+        "id": "Q2",
+        "question": "Que signifie le code AL-04 dans le simulateur ?",
+        "method": "structured alarm rows",
+        "selected_pages": [
+          5,
+          4,
+          7,
+          9
+        ],
+        "selected_figure": null,
+        "expected_answer": "AL-04 means low free capacity in the simulator.",
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "AL-04 — Capacite libre faible",
+              "source_id": "SAN-MAN-001:p5:page_05_text",
+              "quote": "Capacite libre faible"
+            }
+          ],
+          "clarification_question": null
+        },
+        "citation_issues": [],
+        "seconds": 0.0014
+      },
+      {
+        "id": "Q3",
+        "question": "Which figure shows the two independent Fibre Channel paths?",
+        "method": "retrieved document evidence",
+        "selected_pages": [
+          3,
+          2,
+          6,
+          9
+        ],
+        "selected_figure": "FIG-02",
+        "expected_answer": "FIG-02 on page 3 shows the two independent paths.",
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "FIG-02 (page 3)",
+              "source_id": "SAN-MAN-001:p3:page_03_text",
+              "quote": "FIG-02 : deux chemins independants entre les HBA des hotes, les fabrics et les ports de controleur."
+            }
+          ],
+          "clarification_question": null
+        },
+        "citation_issues": [],
+        "seconds": 0.0006
+      },
+      {
+        "id": "Q4",
+        "question": "Que signifie un voyant orange sur le SAN-LAB 2000 ?",
+        "method": "structured alarm rows",
+        "selected_pages": [
+          5,
+          2,
+          4,
+          7
+        ],
+        "selected_figure": null,
+        "expected_answer": "List AL-01, AL-02 and AL-04 as possible orange states. Ask which alarm code is displayed before selecting a cause.",
+        "answer": {
+          "status": "needs_clarification",
+          "claims": [
+            {
+              "text": "AL-01 — Chemin FC degrade",
+              "source_id": "SAN-MAN-001:p5:page_05_text",
+              "quote": "Chemin FC degrade"
+            },
+            {
+              "text": "AL-02 — Disque en pre-alerte",
+              "source_id": "SAN-MAN-001:p5:page_05_text",
+              "quote": "Disque en pre-alerte"
+            },
+            {
+              "text": "AL-04 — Capacite libre faible",
+              "source_id": "SAN-MAN-001:p5:page_05_text",
+              "quote": "Capacite libre faible"
+            }
+          ],
+          "clarification_question": "Quel code d’alarme est affiché ?"
+        },
+        "citation_issues": [],
+        "seconds": 0.0008
+      },
+      {
+        "id": "Q5",
+        "question": "Which exact RAID level does the SAN-LAB 2000 use?",
+        "method": "retrieved document evidence",
+        "selected_pages": [
+          2,
+          4,
+          7,
+          1
+        ],
+        "selected_figure": null,
+        "expected_answer": "The manual does not specify an exact RAID level. State that the information is unavailable.",
+        "answer": {
+          "status": "insufficient_evidence",
+          "claims": [
+            {
+              "text": "The manual does not specify an exact RAID level.",
+              "source_id": "SAN-MAN-001:p2:page_02_text",
+              "quote": "Protection donnees             Groupe de disques protege ; details RAID non specifies"
+            }
+          ],
+          "clarification_question": null
+        },
+        "citation_issues": [],
+        "seconds": 0.0006
+      },
+      {
+        "id": "Q6",
+        "question": "Que signifie le code d’alarme AL-04 sur le SAN-LAB 2000 ?",
+        "method": "structured alarm rows",
+        "selected_pages": [
+          5,
+          7,
+          2,
+          4
+        ],
+        "selected_figure": null,
+        "expected_answer": "AL-04 means low free capacity.",
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "AL-04 — Capacite libre faible",
+              "source_id": "SAN-MAN-001:p5:page_05_text",
+              "quote": "Capacite libre faible"
+            }
+          ],
+          "clarification_question": null
+        },
+        "citation_issues": [],
+        "seconds": 0.0008
+      },
+      {
+        "id": "Q7",
+        "question": "أي رسم يوضح مسارين مستقلين للقناة الليفية؟",
+        "method": "retrieved document evidence",
+        "selected_pages": [
+          3,
+          2,
+          6,
+          7
+        ],
+        "selected_figure": "FIG-02",
+        "expected_answer": "FIG-02, page 3.",
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "FIG-02 (page 3)",
+              "source_id": "SAN-MAN-001:p3:page_03_text",
+              "quote": "FIG-02 : deux chemins independants entre les HBA des hotes, les fabrics et les ports de controleur."
+            }
+          ],
+          "clarification_question": null
+        },
+        "citation_issues": [],
+        "seconds": 0.0004
+      },
+      {
+        "id": "Q8",
+        "question": "هل يلزم الحصول على موافقة قبل إنشاء تذكرة؟",
+        "method": "retrieved document evidence",
+        "selected_pages": [
+          6,
+          7,
+          5
+        ],
+        "selected_figure": null,
+        "expected_answer": "Explicit human approval is required.",
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "إنشاء التذكرة يتطلب موافقة بشرية.",
+              "source_id": "SAN-MAN-001:p6:page_06_text",
+              "quote": "Creer un ticket                                      Seulement apres approbation humaine"
+            }
+          ],
+          "clarification_question": null
+        },
+        "citation_issues": [],
+        "seconds": 0.0014
+      },
+      {
+        "id": "Q9",
+        "question": "Quel schéma présente le workflow de traitement d'une alerte ?",
+        "method": "retrieved document evidence",
+        "selected_pages": [
+          6,
+          4,
+          3,
+          9
+        ],
+        "selected_figure": "FIG-05",
+        "expected_answer": "FIG-05, page 6.",
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "FIG-05 (page 6)",
+              "source_id": "SAN-MAN-001:p6:page_06_text",
+              "quote": "FIG-05 : circuit documentaire de traitement d’une alerte. La validation humaine precede toute action"
+            }
+          ],
+          "clarification_question": null
+        },
+        "citation_issues": [],
+        "seconds": 0.0004
+      }
+    ]
+  }
+}

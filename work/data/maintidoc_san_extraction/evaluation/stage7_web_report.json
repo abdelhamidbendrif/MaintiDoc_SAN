@@ -1,0 +1,16 @@
+{
+  "scope": "Local web, real MCP stdio, simulated photo/answer model and Telegram updates.",
+  "checks": {
+    "web_home_and_assets": true,
+    "login_and_logout": true,
+    "origin_and_host_checks": true,
+    "clarification_and_citation": true,
+    "protected_diagram": true,
+    "mcp_history": true,
+    "ticket_written_after_approval": true,
+    "role_and_document_isolation": true,
+    "bounded_photo_observation": true,
+    "metadata_only_monitoring": true,
+    "telegram_private_read_only": true
+  }
+}
